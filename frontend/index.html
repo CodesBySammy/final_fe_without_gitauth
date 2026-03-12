@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XAI Reviewer | AI Powered Code Analysis</title>
+    <!-- Modern Font: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Abstract 3D Orbs for Background -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="container">
+        <!-- Glassmorphism Card -->
+        <div class="glass-card tilt-card" id="mainCard">
+            
+            <header class="header">
+                <div class="logo-container">
+                    <i data-feather="cpu" class="logo-icon"></i>
+                </div>
+                <h1>Enterprise <span class="text-gradient">XAI</span></h1>
+                <p class="subtitle">Explainable AI Pull Request Reviewer</p>
+            </header>
+
+            <div class="content">
+                <p class="description">
+                    Connect your GitHub repository instantly. Our ML engines will analyze every pull request for architectural risk, semantic vulnerabilities, and code complexity.
+                </p>
+
+                <!-- Input Form -->
+                <form id="repoForm" class="input-form">
+                    <div class="input-group">
+                        <i data-feather="github" class="input-icon"></i>
+                        <input 
+                            type="url" 
+                            id="repoUrl" 
+                            placeholder="https://github.com/username/repository" 
+                            required
+                            autocomplete="off"
+                        >
+                    </div>
+                    <button type="submit" id="submitBtn" class="premium-btn">
+                        <span class="btn-text">Connect Repository</span>
+                        <i data-feather="arrow-right" class="btn-icon"></i>
+                        <div class="btn-loader loader-hidden"></div>
+                    </button>
+                </form>
+
+                <!-- Status Message Area -->
+                <div id="statusMessage" class="status-message hidden">
+                    <i data-feather="check-circle" class="status-icon success"></i>
+                    <p id="statusText">Successfully connected to repository!</p>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper"><i data-feather="shield"></i></div>
+                    <span class="feature-text">CodeBERT SEC-SCAN</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper"><i data-feather="git-pull-request"></i></div>
+                    <span class="feature-text">AST Analysis</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper"><i data-feather="activity"></i></div>
+                    <span class="feature-text">SHAP Explainer</span>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        // Init feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
